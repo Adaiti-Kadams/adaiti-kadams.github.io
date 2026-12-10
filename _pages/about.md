@@ -33,3 +33,10 @@ My work combines computing education research with practical experience in softw
 [ORCID](https://orcid.org/0000-0002-6381-4226) · [Google Scholar](https://scholar.google.com/citations?user=RqKmcvwAAAAJ) · [ResearchGate](https://www.researchgate.net/profile/Adaiti-Kadams) · [Web of Science](https://www.webofscience.com/wos/author/record/RNZ-7489-2026) · [LinkedIn](https://www.linkedin.com/in/adaiti-kadams-7449a545) · [GitHub](https://github.com/Adaiti-Kadams)
 
 [Download academic CV]({{ "/assets/pdf/Adaiti_Allen_Kadams_CV.pdf" | relative_url }})
+
+<style>
+  .profile img,
+  img[src*="prof_pic"] {
+    background-color: #000000 !important;
+  }
+</style>
