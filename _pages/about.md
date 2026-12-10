@@ -34,9 +34,3 @@ My work combines computing education research with practical experience in softw
 
 [Download academic CV]({{ "/assets/pdf/Adaiti_Allen_Kadams_CV.pdf" | relative_url }})
 
-<style>
-  .profile img,
-  img[src*="prof_pic"] {
-    background-color: #000000 !important;
-  }
-</style>
