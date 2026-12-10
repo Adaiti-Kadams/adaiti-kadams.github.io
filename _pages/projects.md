@@ -1,65 +1,28 @@
 ---
 layout: page
-title: projects
-permalink: /projects/
-description: A growing collection of your cool projects.
+permalink: /research/
+title: Research
+description: Research directions and ongoing work.
 nav: true
-nav_order: 3
-display_categories: [work, fun]
-horizontal: false
+nav_order: 1
 ---
 
-<!-- pages/projects.md -->
-<div class="projects">
-{% if site.enable_project_categories and page.display_categories %}
-  <!-- Display categorized projects -->
-  {% for category in page.display_categories %}
-  <a id="{{ category }}" href=".#{{ category }}">
-    <h2 class="category">{{ category }}</h2>
-  </a>
-  {% assign categorized_projects = site.projects | where: "category", category %}
-  {% assign sorted_projects = categorized_projects | sort: "importance" %}
-  <!-- Generate cards for each project -->
-  {% if page.horizontal %}
-  <div class="container">
-    <div class="row row-cols-1 row-cols-md-2">
-    {% for project in sorted_projects %}
-      {% include projects_horizontal.liquid %}
-    {% endfor %}
-    </div>
-  </div>
-  {% else %}
-  <div class="row row-cols-1 row-cols-md-3">
-    {% for project in sorted_projects %}
-      {% include projects.liquid %}
-    {% endfor %}
-  </div>
-  {% endif %}
-  {% endfor %}
+## Generative AI and higher-order thinking in programming education
 
-{% else %}
+My doctoral research examines how students demonstrate critical thinking, problem-solving and creativity when working with AI-generated code, and how these abilities can be supported and assessed.
 
-<!-- Display projects without categories -->
+### Trace-based assessment of higher-order thinking (ongoing)
 
-{% assign sorted_projects = site.projects | sort: "importance" %}
+I investigate how student interactions with AI and programming artefacts can provide evidence of reasoning, evaluation and creative problem-solving. The work focuses on developing assessment approaches for AI-assisted programming.
 
-  <!-- Generate cards for each project -->
+### ASTRA: Adaptive multi-agent AI for collaborative programming (in development)
 
-{% if page.horizontal %}
+I am developing an adaptive multi-agent system to support collaborative programming and independent reasoning. The research explores how AI-based support can facilitate learning while maintaining students’ active participation and responsibility for decisions.
 
-  <div class="container">
-    <div class="row row-cols-1 row-cols-md-2">
-    {% for project in sorted_projects %}
-      {% include projects_horizontal.liquid %}
-    {% endfor %}
-    </div>
-  </div>
-  {% else %}
-  <div class="row row-cols-1 row-cols-md-3">
-    {% for project in sorted_projects %}
-      {% include projects.liquid %}
-    {% endfor %}
-  </div>
-  {% endif %}
-{% endif %}
-</div>
+### Responsible AI use and programming assessment
+
+This research direction considers how programming assessment can move beyond evaluating final code to examine how learners reason about and evaluate AI-generated solutions.
+
+## Related publications
+
+See the [publications page]({{ '/publications/' | relative_url }}) for published research on generative AI, computing education and introductory programming.
