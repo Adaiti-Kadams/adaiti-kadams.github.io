@@ -1,0 +1,18 @@
+{%- if entry.award_name -%}
+  {%- capture entrytype -%}
+    {{ entrytype }}
+    <span style="
+      display: inline-block;
+      background-color: #fff2c6;
+      color: #805700;
+      border: 1px solid #d4af37;
+      border-radius: 5px;
+      padding: 3px 8px;
+      margin: 4px;
+      font-size: 0.85em;
+      font-weight: 600;
+      font-style: normal;">
+      🏆 {{ entry.award_name | escape }}
+    </span>
+  {%- endcapture -%}
+{%- endif -%}
