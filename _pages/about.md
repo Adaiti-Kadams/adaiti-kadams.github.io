@@ -6,7 +6,7 @@ subtitle: Doctoral Researcher · University of Eastern Finland | Lecturer · Mod
   Adama University
 profile:
   align: right
-  image: prof_pic.jpg
+  image: prof_pic.png
   image_circular: false
   more_info: <p>School of Computing</p><p>Joensuu, Finland</p>
 selected_papers: true
