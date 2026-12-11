@@ -24,7 +24,7 @@ Academic CV based on the version dated 3 December 2026.
 ## Academic and professional experience
 
 - **Doctoral Researcher** — University of Eastern Finland, School of Computing · 2026–present. Research on generative AI, higher-order thinking skills, programming education and assessment; development of an adaptive multi-agent AI system.
-- **Lecturer II** — Modibbo Adama University, Department of Computer Science · 2019–present. Teaching, assessment, research supervision and departmental administration.
+- **Lecturer** — Modibbo Adama University, Department of Computer Science · 2019–present. Teaching, assessment, research supervision and departmental administration.
 - **Consultant and Project Manager** — Fyemto Integrated Logistics & Transport Services Ltd. · 2017–present. Electronic vehicle registration system support, staff training, help desk and web applications.
 - **Associate Consultant** — Discovery Cycle Professionals · 2016–2017. Technology and innovation division; tax automation, ERP customisation, requirements analysis and server administration.
 - **System Analyst** — Independent National Electoral Commission · 2013–2014. Electronic data processing requirements, workflow, training and application support.
@@ -35,7 +35,7 @@ Academic CV based on the version dated 3 December 2026.
 
 - **Modibbo Adama University travel grant** — 2025. Full travel, registration and participation support for ConNovate 2025, Kano.
 - **University of Eastern Finland doctoral researcher appointment** — 2025. Salaried doctoral research employment, Jan 2026–Dec 2028.
-- **NITDA merit scholarship** — 2013. Best performing Adamawa State participant in the national merit examination; MSc scholarship at Kingston University.
+- **NITDA merit scholarship** — 2013. Best-performing Adamawa State participant in the national merit examination; MSc scholarship at Kingston University.
 - **International student ambassador and model** — 2014–2015. Kingston University London.
 
 ## Research supervision and teaching

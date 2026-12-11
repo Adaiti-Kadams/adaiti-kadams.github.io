@@ -7,7 +7,7 @@ nav: true
 nav_order: 3
 ---
 
-Since 2019, I have taught undergraduate and postgraduate diploma courses in computer science. All courses listed below were delivered in English. Figures are as reported in my CV (December 2026).
+Since 2019, I have taught undergraduate and postgraduate diploma courses in computer science. All courses listed below were delivered in English.
 
 ## Undergraduate courses
 
@@ -35,6 +35,6 @@ Since 2019, I have taught undergraduate and postgraduate diploma courses in comp
 ## Research supervision
 
 - 62 undergraduate projects (2019–2025)
-- 2 postgraduate diploma projects (2025–present)
+- 2 postgraduate diploma projects (2025)
 
-My teaching interests include introductory programming, software engineering, web development and responsible use of AI in computing education.
+My teaching interests include introductory programming, software engineering, web development, and responsible use of AI in computing education.
